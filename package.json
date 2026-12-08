@@ -7,7 +7,7 @@
     "sample-test": "npx browserstack-node-sdk playwright test --config=./playwright.config.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.23.4"
   },
   "keywords": [],
   "author": "",
